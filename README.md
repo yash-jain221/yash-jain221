@@ -49,4 +49,5 @@ Each coursework repo links every assignment to its demo video and report.
 ## 📫 Connect
 
 <!-- LINKEDIN_PLACEHOLDER -->
-- GitHub: [@yash-jain221](https://github.com/yash-jain221)
+- 📧 Email: [jainyash478@gmail.com](mailto:jainyash478@gmail.com)
+- 💻 GitHub: [@yash-jain221](https://github.com/yash-jain221)
