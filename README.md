@@ -48,6 +48,8 @@ Each coursework repo links every assignment to its demo video and report.
 
 ## 📫 Connect
 
-<!-- LINKEDIN_PLACEHOLDER -->
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Yash%20Jain-0A66C2?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/yash-jain-a05776191/)
+
+- 💼 LinkedIn: [linkedin.com/in/yash-jain](https://www.linkedin.com/in/yash-jain-a05776191/)
 - 📧 Email: [jainyash478@gmail.com](mailto:jainyash478@gmail.com)
 - 💻 GitHub: [@yash-jain221](https://github.com/yash-jain221)
